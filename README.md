@@ -1,7 +1,7 @@
 # Mini Projet 4 - Ghost in the Browser
 ## M4-C2: Détection et blocage d'un scraper
 
-**Étudiant:** [Votre Nom]  
+**Étudiant:** chouayeb benltaief  
 **Classe:** 3LI - ESSTHS  
 **Année:** 2025/2026  
 **Responsable:** Ala Eddine KHARRAT
